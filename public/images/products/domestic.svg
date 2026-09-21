@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="domesticBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="waterBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="600" rx="32" fill="url(#bgGrad3)"/>
+
+  <!-- Wall-Mount Domestic Chassis -->
+  <rect x="160" y="80" width="280" height="440" rx="24" fill="url(#domesticBody)" stroke="#CBD5E1" stroke-width="4"/>
+
+  <!-- Curved Accent Strip (Home Spark Aqua) -->
+  <path d="M 160 160 Q 300 200 440 160 L 440 80 L 160 80 Z" fill="#0284C7"/>
+  <rect x="160" y="80" width="280" height="4" fill="#38BDF8"/>
+
+  <!-- Brand Typography -->
+  <text x="300" y="125" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="900" text-anchor="middle" letter-spacing="2">HOME SPARK</text>
+  <text x="300" y="145" fill="#BAE6FD" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="1">DOMESTIC RO PURIFIER</text>
+
+  <!-- Dual Filtration Inspection Tubes -->
+  <rect x="190" y="195" width="95" height="100" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="315" y="195" width="95" height="100" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="237" y="240" fill="#0284C7" font-family="system-ui, sans-serif" font-size="11" font-weight="800" text-anchor="middle">RO FILTER</text>
+  <text x="237" y="258" fill="#64748B" font-family="system-ui, sans-serif" font-size="8" font-weight="600" text-anchor="middle">Multi-layer</text>
+
+  <text x="362" y="240" fill="#0D9488" font-family="system-ui, sans-serif" font-size="11" font-weight="800" text-anchor="middle">UV + UF</text>
+  <text x="362" y="258" fill="#64748B" font-family="system-ui, sans-serif" font-size="8" font-weight="600" text-anchor="middle">Sterilization</text>
+
+  <!-- Clear Water Tank Reservoir with Level Gauge -->
+  <rect x="185" y="315" width="230" height="150" rx="12" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="2"/>
+  <rect x="195" y="350" width="210" height="105" rx="8" fill="url(#waterBlue)"/>
+
+  <!-- Water Level Gauge Overlay -->
+  <line x1="210" y1="365" x2="225" y2="365" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="210" y1="385" x2="225" y2="385" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="210" y1="405" x2="235" y2="405" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="210" y1="425" x2="225" y2="425" stroke="#FFFFFF" stroke-width="2"/>
+
+  <text x="300" y="410" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="900" text-anchor="middle">8 LITRE TANK</text>
+  <text x="300" y="430" fill="#E0F2FE" font-family="system-ui, sans-serif" font-size="9" font-weight="600" text-anchor="middle">Clean Drinking Water</text>
+
+  <!-- Tap Dispenser -->
+  <rect x="290" y="480" width="20" height="20" rx="4" fill="#64748B"/>
+  <circle cx="300" cy="510" r="3.5" fill="#0284C7"/>
+</svg>

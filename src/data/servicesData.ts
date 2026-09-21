@@ -1,0 +1,148 @@
+import { ServiceDetail } from "@/types";
+
+export const servicesList: ServiceDetail[] = [
+  {
+    id: "ro-repair",
+    title: "RO Repair",
+    tagline: "Diagnostic and repair for leakage, motor issues, low water flow, or taste variance",
+    estimatedPrice: "Price on request / Quote on inspection",
+    duration: "Standard visit",
+    warranty: "Service inspection terms apply",
+    description:
+      "Troubleshooting for water purifier issues including power faults, pump vibrations, continuous waste water discharge, or low pressure. Carried out after doorstep diagnosis.",
+    iconName: "Wrench",
+    highlights: [
+      "Doorstep diagnosis and inspection",
+      "Digital TDS input and output testing",
+      "Electrical circuit and power supply checks",
+      "Clear explanation before any parts replacement",
+    ],
+    includes: [
+      "Multi-point diagnostic check",
+      "Booster pump and adapter inspection",
+      "Tubing and connector leak inspection",
+      "TDS level verification before and after service",
+    ],
+    recommendedInterval: "When purifier exhibits leaks, reduced flow, or abnormal sound",
+  },
+  {
+    id: "ro-servicing",
+    title: "RO Servicing",
+    tagline: "Cleaning, tank sanitization, sediment flushing and routine system tune-up",
+    estimatedPrice: "Price on request / Quote on inspection",
+    duration: "Standard visit",
+    warranty: "Service inspection terms apply",
+    description:
+      "Routine preventive maintenance to maintain water quality and system efficiency. Includes storage tank sanitization, pre-filter bowl cleaning, and water quality testing.",
+    iconName: "ShieldCheck",
+    highlights: [
+      "Storage tank food-grade sanitization",
+      "Pre-filter housing cleaning",
+      "Connector and O-ring inspection",
+      "Raw and purified water TDS measurement",
+    ],
+    includes: [
+      "Tank antibacterial sanitization",
+      "Pre-filter housing sediment flush",
+      "Tubing and valve inspection",
+      "Flow rate check and leakage audit",
+    ],
+    recommendedInterval: "Periodic servicing as recommended for your water conditions",
+  },
+  {
+    id: "ro-installation",
+    title: "RO Installation",
+    tagline: "Wall-mounting, uninstallation, or relocation with proper plumbing setup",
+    estimatedPrice: "Price on request / Quote on inspection",
+    duration: "Standard visit",
+    warranty: "Installation workmanship terms apply",
+    description:
+      "Wall-mounting, under-sink positioning, or safe uninstallation and relocation of domestic and commercial water purifiers with appropriate plumbing connections.",
+    iconName: "Maximize2",
+    highlights: [
+      "Secure wall mounting or under-sink placement",
+      "Plumbing diverter valve and input connection",
+      "Waste water pipe routing",
+      "Pre-filter housing mounting",
+    ],
+    includes: [
+      "Mounting bracket fixing",
+      "Input water line connection",
+      "System priming and initial flush",
+      "Operation check and leak audit",
+    ],
+    recommendedInterval: "During home shifting, kitchen renovation, or new RO setup",
+  },
+  {
+    id: "filter-replacement",
+    title: "Filter Replacement",
+    tagline: "Replacement of sediment filters, carbon blocks, RO membranes, or mineral cartridges",
+    estimatedPrice: "Price on request / Quote on inspection",
+    duration: "Standard visit",
+    warranty: "Manufacturer spare terms apply",
+    description:
+      "Replacement of clogged spun filters, activated carbon blocks, ultra-filtration (UF), or reverse osmosis membranes suitable for your purifier model.",
+    iconName: "Layers",
+    highlights: [
+      "Inspection of existing cartridges",
+      "Compatible replacement options",
+      "Optional mineral and alkaline cartridge addition",
+      "System flush following filter replacement",
+    ],
+    includes: [
+      "Pre-filter cartridge change",
+      "Inline filter inspection and replacement",
+      "Membrane housing cleaning",
+      "TDS check following installation",
+    ],
+    recommendedInterval: "Periodic replacement based on water usage and incoming TDS",
+  },
+  {
+    id: "amc-plans",
+    title: "AMC Plans",
+    tagline: "Scheduled annual maintenance coverage for uninterrupted pure water",
+    estimatedPrice: "Price on request / Customized annual plans",
+    duration: "Annual coverage",
+    warranty: "Annual contract terms apply",
+    description:
+      "Annual Maintenance Contract (AMC) options covering scheduled preventive visits, breakdown attendance, and specified filter replacements for domestic and commercial units.",
+    iconName: "Award",
+    highlights: [
+      "Scheduled periodic maintenance visits",
+      "Breakdown service attendance",
+      "Filter replacement options as per plan terms",
+      "Water quality and TDS monitoring",
+    ],
+    includes: [
+      "Periodic scheduled servicing",
+      "Filter changes as specified in agreed contract",
+      "Complimentary water testing during visits",
+      "Priority customer service scheduling",
+    ],
+    recommendedInterval: "Renewable annually",
+  },
+  {
+    id: "water-quality-testing",
+    title: "Water Quality Testing",
+    tagline: "Digital TDS and water quality evaluation at your doorstep in Delhi",
+    estimatedPrice: "Price on request / Included with service",
+    duration: "Standard visit",
+    warranty: "Instant digital readout report",
+    description:
+      "Doorstep measurement of your input tap water vs purified water using digital TDS meters to evaluate filtration performance.",
+    iconName: "Droplets",
+    highlights: [
+      "Digital TDS meter readout",
+      "Comparative tap vs purified reading",
+      "Filter performance assessment",
+      "Practical recommendations for your water supply",
+    ],
+    includes: [
+      "Tap water baseline test",
+      "Purified water comparative reading",
+      "Membrane rejection check",
+      "Water quality guidance",
+    ],
+    recommendedInterval: "Whenever water taste changes or after major plumbing work",
+  },
+];

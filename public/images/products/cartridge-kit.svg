@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="sedGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="carbGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="membGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="600" rx="32" fill="url(#bgGrad6)"/>
+
+  <!-- Outer Presentation Pack Box -->
+  <rect x="100" y="90" width="400" height="420" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+  <rect x="110" y="100" width="380" height="60" rx="12" fill="#0F172A"/>
+
+  <text x="300" y="130" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="14" font-weight="900" text-anchor="middle" letter-spacing="2">HOME SPARK GENUINE SPARES</text>
+  <text x="300" y="148" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle">RO REPLACEMENT CARTRIDGE BUNDLE</text>
+
+  <!-- 3 Cartridges Side by Side -->
+  <!-- 1. Spun Sediment -->
+  <rect x="140" y="190" width="85" height="260" rx="12" fill="url(#sedGrad)" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="150" y="210" width="65" height="40" rx="6" fill="#0284C7" fill-opacity="0.15"/>
+  <text x="182" y="235" fill="#0284C7" font-family="system-ui, sans-serif" font-size="11" font-weight="900" text-anchor="middle">SPUN</text>
+  <text x="182" y="320" fill="#64748B" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle">5 Micron</text>
+  <text x="182" y="338" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="8" font-weight="600" text-anchor="middle">Sediment</text>
+
+  <!-- 2. Carbon Block -->
+  <rect x="257" y="190" width="85" height="260" rx="12" fill="url(#carbGrad)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="267" y="210" width="65" height="40" rx="6" fill="#FFFFFF" fill-opacity="0.15"/>
+  <text x="300" y="235" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="900" text-anchor="middle">CARBON</text>
+  <text x="300" y="320" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle">Block</text>
+  <text x="300" y="338" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="8" font-weight="600" text-anchor="middle">Chlorine</text>
+
+  <!-- 3. RO Membrane (Spiral Wound) -->
+  <rect x="375" y="190" width="85" height="260" rx="12" fill="url(#membGrad)" stroke="#0369A1" stroke-width="2"/>
+  <rect x="385" y="210" width="65" height="40" rx="6" fill="#FFFFFF" fill-opacity="0.2"/>
+  <text x="417" y="235" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="900" text-anchor="middle">RO TFC</text>
+  <text x="417" y="320" fill="#E0F2FE" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle">0.0001µ</text>
+  <text x="417" y="338" fill="#BAE6FD" font-family="system-ui, sans-serif" font-size="8" font-weight="600" text-anchor="middle">75 / 80 GPD</text>
+
+  <!-- Bottom Genuine Quality Bar -->
+  <rect x="130" y="470" width="340" height="25" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="300" y="486" fill="#0284C7" font-family="system-ui, sans-serif" font-size="9" font-weight="800" text-anchor="middle">ISO 9001:2015 Process Compatible Kit</text>
+</svg>

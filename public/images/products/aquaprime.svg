@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="tankGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="panelGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="600" height="600" rx="32" fill="url(#bgGrad1)"/>
+
+  <!-- Purifier Outer Chassis -->
+  <rect x="150" y="70" width="300" height="460" rx="28" fill="url(#bodyGrad1)" stroke="#CBD5E1" stroke-width="4"/>
+  <rect x="158" y="78" width="284" height="444" rx="22" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Top Display Fascia (Navy Glass) -->
+  <rect x="175" y="100" width="250" height="150" rx="16" fill="url(#panelGrad1)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Brand Label -->
+  <text x="200" y="132" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="14" font-weight="900" letter-spacing="2">HOME SPARK</text>
+  <text x="200" y="148" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="1">AQUAPRIME RO + UV</text>
+
+  <!-- LED Power & Active Indicators -->
+  <circle cx="390" cy="132" r="5" fill="#10B981"/>
+  <circle cx="390" cy="132" r="8" fill="#10B981" fill-opacity="0.3"/>
+  <text x="345" y="135" fill="#10B981" font-family="system-ui, sans-serif" font-size="9" font-weight="700">ACTIVE</text>
+
+  <!-- Digital TDS Display Sub-box -->
+  <rect x="195" y="165" width="210" height="65" rx="10" fill="#020617" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="210" y="185" fill="#64748B" font-family="system-ui, sans-serif" font-size="9" font-weight="600">PURIFIED WATER TDS</text>
+  <text x="210" y="215" fill="#38BDF8" font-family="monospace" font-size="28" font-weight="900">54</text>
+  <text x="250" y="215" fill="#64748B" font-family="system-ui, sans-serif" font-size="12" font-weight="600">PPM</text>
+  <text x="320" y="200" fill="#10B981" font-family="system-ui, sans-serif" font-size="10" font-weight="800">OPTIMAL</text>
+  <text x="320" y="215" fill="#06B6D4" font-family="system-ui, sans-serif" font-size="8" font-weight="600">0.0001µ RO</text>
+
+  <!-- Water Reservoir Section (Transparent Chamber) -->
+  <rect x="175" y="270" width="250" height="210" rx="16" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="2"/>
+  <rect x="185" y="320" width="230" height="150" rx="10" fill="url(#tankGrad1)"/>
+
+  <!-- Water Surface Wave Effect -->
+  <path d="M 185 320 Q 242 312 300 320 T 415 320 L 415 330 L 185 330 Z" fill="#7DD3FC" opacity="0.8"/>
+  <text x="300" y="400" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1">PURE WATER 10L</text>
+  <text x="300" y="420" fill="#E0F2FE" font-family="system-ui, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Food-Grade Sealed Tank</text>
+
+  <!-- Chrome Dispensing Tap -->
+  <rect x="290" y="490" width="20" height="18" rx="4" fill="#94A3B8"/>
+  <path d="M 300 508 L 300 522" stroke="#0284C7" stroke-width="4" stroke-linecap="round" stroke-dasharray="2,3"/>
+  <circle cx="300" cy="528" r="3" fill="#0284C7"/>
+
+  <!-- Quality Stamp -->
+  <circle cx="215" cy="300" r="14" fill="#E0F2FE"/>
+  <text x="215" y="304" fill="#0284C7" font-family="system-ui, sans-serif" font-size="9" font-weight="900" text-anchor="middle">RO</text>
+</svg>
