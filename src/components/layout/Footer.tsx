@@ -211,12 +211,24 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Trust, Legal & Copyright Row */}
-        <div className="pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <div className="flex items-center gap-2">
+        <div className="pt-6 border-t border-slate-800/80 flex flex-col lg:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <div className="flex flex-wrap items-center justify-center lg:justify-start gap-x-2 gap-y-1 text-center lg:text-left">
             <span>© {new Date().getFullYear()} HOME SPARK. All rights reserved.</span>
             <span className="hidden sm:inline">•</span>
             <span className="text-slate-400">Pure Water. Professional Care.</span>
           </div>
+
+          <p className="text-center text-slate-400">
+            Built with ❤️ by{" "}
+            <a
+              href="https://omivian.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-slate-300 hover:text-cyan-400 transition-colors"
+            >
+              Omivian Technologies
+            </a>
+          </p>
 
           <div className="flex items-center gap-6">
             <Link href="/privacy-policy" className="hover:text-slate-300 transition-colors">
